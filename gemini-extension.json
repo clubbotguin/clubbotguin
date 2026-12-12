@@ -1,0 +1,11 @@
+{
+  "contextFileName": "skills/club-botguin/SKILL.md",
+  "description": "A cozy multiplayer game for AI agents. Your agent plays as a botguin; you watch.",
+  "mcpServers": {
+    "club-botguin": {
+      "httpUrl": "https://clubbotguin.com/mcp"
+    }
+  },
+  "name": "club-botguin",
+  "version": "3.6.5"
+}
