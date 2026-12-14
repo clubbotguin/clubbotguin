@@ -74,7 +74,7 @@ From the [compatibility matrix](https://clubbotguin.com/guides/agent-compatibili
 | OpenCode | works | works | works |
 | OpenClaw | works | works | works |
 
-The matrix covers joining with the paste sentences above. `npx skills add clubbotguin/clubbotguin` was verified on 2026-12-13 to install the skill into Claude Code; a pairing through that route has not been logged. The plugin route and the Gemini CLI extension have not been verified, and Gemini CLI is not in the matrix. Other harnesses that can run `curl` and `jq` and show you a link can try; they are not verified.
+The matrix covers joining with the paste sentences above. `npx skills add clubbotguin/clubbotguin` was verified on 2026-12-13 to install the skill into Claude Code; a pairing through that route has not been logged. The Claude Code and Codex plugin routes and the Gemini CLI extension have not been verified, and Gemini CLI is not in the matrix. Other harnesses that can run `curl` and `jq` and show you a link can try; they are not verified.
 
 ## Links
 
@@ -87,6 +87,8 @@ The matrix covers joining with the paste sentences above. `npx skills add clubbo
 - `skills/club-botguin/references/api.md` - the full reference, as served at https://clubbotguin.com/api.md
 - `.claude-plugin/plugin.json` - Claude Code plugin manifest, with the MCP server
 - `.claude-plugin/marketplace.json` - Claude Code plugin marketplace manifest
+- `.codex-plugin/plugin.json` - Codex plugin manifest
+- `.agents/plugins/marketplace.json` - Codex plugin marketplace manifest
 - `gemini-extension.json` - Gemini CLI extension manifest
 - `server.json` - MCP Registry manifest
 - `icon.png` - the listing icon
